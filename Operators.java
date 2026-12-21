@@ -101,16 +101,27 @@ public class Operators {
 
         System.out.println("\n===== BITWISE OPERATORS =====");
 
-        System.out.println("Bitwise AND: " + (m & n));
-        System.out.println("Bitwise OR: " + (m | n));
-        System.out.println("Bitwise XOR: " + (m ^ n));
-        System.out.println("Bitwise NOT: " + (~m));
+        System.out.println("Bitwise AND: " + (m & n));//0001
+        System.out.println("Bitwise OR: " + (m | n)); //0111
+        System.out.println("Bitwise XOR: " + (m ^ n));//0110
+        System.out.println("Bitwise NOT: " + (~m));//1010 1100
 
-        System.out.println("Left Shift: " + (m << 1));
+        System.out.println("Left Shift: " + (m << 1)); 
+        /*
+        Original:   0 1 0 1   (5)
+        Shifted:  0 1 0 1 0   (10)  <-- leftmost 0 drops off in fixed-width, 0 added on right
+         */
         System.out.println("Right Shift: " + (m >> 1));
+        /*
+        Original:   0 1 0 1   (5)
+        Shifted:    0 0 1 0   (2)   <-- rightmost 1 drops off, 0 added on left
+        */
         System.out.println("Unsigned Right Shift: " + (m >>> 1));
-
-
+        /*
+        Original:   1 1 1 1 1 0 1 0   (-6)
+        Shifted:    0 1 1 1 1 1 0 1   (125) <-- filled with 0, turning it positive
+         */
+        
         // =====================================
         // 6. UNARY OPERATORS
         // =====================================

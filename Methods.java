@@ -6,6 +6,7 @@ public class Methods {
 
     // Instance variable
     int instanceValue = 200;
+    //a non-static variable declared inside a class, outside of any method, constructor, or block.
 
 
     public static void main(String[] args) {
@@ -15,6 +16,7 @@ public class Methods {
         // =====================================
         // A method is a block of code that performs a task.
         // We call a method to execute it.
+        // Supporting reusability and Do not repeat yourself principle 
 
         System.out.println("===== METHODS =====");
 
@@ -22,10 +24,10 @@ public class Methods {
 
 
         // =====================================
-        // 2. PARAMETERS
+        // 2. PARAMETERS & ARGUMENTS 
         // =====================================
-        // Parameters are variables that receive
-        // values when a method is called.
+        // Parameters are the variables defined in a method declaration
+        // Arguments are the actual values passed into that method when it is called
 
         System.out.println("\n===== PARAMETERS =====");
 

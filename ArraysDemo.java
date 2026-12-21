@@ -46,6 +46,9 @@ public class ArraysDemo {
             {1, 2, 3},
             {4, 5, 6}
         };
+        //arr.length - length of array 
+        //arr[i].length - length of row 
+        //arr[i][j].length - returns the length of the innermost 1D array stored at [i][j] , works only for 3D Arrays
 
         System.out.println("Element: " + matrix[0][1]);
 

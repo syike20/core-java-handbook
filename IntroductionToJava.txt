@@ -12,9 +12,10 @@ Features of Java
 - Robust (Cannot be breaked) : Handles Errors and Memory Management
 - Multithreaded : Executes Multiple task simultaneously
 
+JDK & JRE & JVM 
 - JDK: Contains development tools like compiler (javac), along with runtime components.
 - JRE: Contains JVM and libraries required to run Java applications.
-- JVM: Converts bytecode into machine-specific instructions and executes them as well as is platform dependent.
+- JVM: Converts bytecode into machine-specific instructions and executes them as well as it is platform dependent.
 
 Java Compilation Process
 
