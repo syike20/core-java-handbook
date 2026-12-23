@@ -6,8 +6,18 @@ public class Operators {
         // =====================================
         // 1. ARITHMETIC OPERATORS
         // =====================================
-
+        
         // Used to perform mathematical operations.
+        // Perform operations from left to right.
+        // Priority : () -> * , / -> + , - 
+        //-----------------------------------------------------------------------
+        // Java evaluates right side of = first before cause conversion confusion
+        // Example : double a = 7/2 * 9/2 
+        // a = 4 because all the right side values are integer literals
+        // to Solve : double a = 7.0/2 * 9/2 
+        //-----------------------------------------------------------------------
+
+
 
         int a = 10;
         int b = 3;

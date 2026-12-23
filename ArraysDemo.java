@@ -1,4 +1,13 @@
+/*
+An array in Java is a fixed-size container object that 
+stores multiple values of the exact same data type under a single variable name.
 
+    - Contigous memory allocation (back-to-back)
+    - Fixed Length
+    - Homogeneous Elements 
+    - Automatic Default values
+    - int[] arr is stored in stack containing reference to the original elements [10,20,30,40] in heap.
+ */
 import java.util.Arrays;
 
 public class ArraysDemo {

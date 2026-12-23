@@ -24,7 +24,13 @@ public class VariablesAndDatatypes {
         // 2. PRIMITIVE DATA TYPES
         // =====================================
 
-        // Java has 8 primitive data types.
+        /*
+        A primitive data type in Java is a predefined, 
+        built-in data type that directly holds a single simple value
+        (like a number, character, or boolean) rather than an object reference. 
+        Java has eight primitive data types, all named with reserved lowercase keywords 
+        and stored directly in stack memory for fast access
+        */
 
         // Integer types
         byte a = 10;              // 1 byte
@@ -57,7 +63,11 @@ public class VariablesAndDatatypes {
         // 3. NON-PRIMITIVE DATA TYPES
         // =====================================
 
-        // Non-primitive types store references to objects.
+        /*
+        In Java, a non-primitive data type (also called a reference data type) 
+        does not store the actual value directly in the variable. 
+        Instead, it stores a memory address (reference) that points to an object located in heap memory.
+        */
         // Examples: String, Arrays, Classes and Interfaces.
 
         String city = "Pune";
