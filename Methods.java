@@ -1,4 +1,3 @@
-
 public class Methods {
 
     // Class-level variable (static scope)
@@ -6,7 +5,7 @@ public class Methods {
 
     // Instance variable
     int instanceValue = 200;
-    //a non-static variable declared inside a class, outside of any method, constructor, or block.
+    // a non-static variable declared inside a class, outside of any method, constructor, or block.
 
 
     public static void main(String[] args) {
@@ -16,7 +15,7 @@ public class Methods {
         // =====================================
         // A method is a block of code that performs a task.
         // We call a method to execute it.
-        // Supporting reusability and Do not repeat yourself principle 
+        // Supporting reusability and Do not repeat yourself principle
 
         System.out.println("===== METHODS =====");
 
@@ -24,7 +23,7 @@ public class Methods {
 
 
         // =====================================
-        // 2. PARAMETERS & ARGUMENTS 
+        // 2. PARAMETERS & ARGUMENTS
         // =====================================
         // Parameters are the variables defined in a method declaration
         // Arguments are the actual values passed into that method when it is called
@@ -121,6 +120,24 @@ public class Methods {
         }
 
         // blockValue cannot be accessed outside the if block.
+
+
+        // =====================================
+        // 8. VARARGS (VARIABLE ARGUMENTS)
+        // =====================================
+        // Allows a method to accept 0, 1, or more arguments
+        // of the same type without writing extra overloads.
+        // Inside the method, `numbers` behaves like an int[].
+
+        System.out.println("\n===== VARARGS =====");
+
+        System.out.println("Sum (0 args): " + sumAll());
+        System.out.println("Sum (2 args): " + sumAll(10, 20));
+        System.out.println("Sum (4 args): " + sumAll(10, 20, 30, 40));
+        System.out.println("Sum (array): " + sumAll(new int[]{5, 15, 25}));
+
+        printSummary("Scores", 80, 90, 95);
+        printSummary("Empty");
     }
 
 
@@ -146,9 +163,10 @@ public class Methods {
     // RETURN VALUE EXAMPLE
     // =====================================
 
-    //static int add(int a, int b) {
-    //    return a + b;
-    //}
+    // Uncomment if you want a standalone add(int, int) outside overloading
+    // static int add(int a, int b) {
+    //     return a + b;
+    // }
 
 
     // =====================================
@@ -194,6 +212,28 @@ public class Methods {
 
         // Recursive call
         return n * fact(n - 1);
+    }
+
+
+    // =====================================
+    // VARARGS EXAMPLES
+    // =====================================
+
+    static int sumAll(int... numbers) {
+        int total = 0;
+        for (int n : numbers) {
+            total += n;
+        }
+        return total;
+    }
+
+    // Fixed parameters come first; varargs must be last.
+    static void printSummary(String label, int... values) {
+        System.out.print(label + ": ");
+        for (int v : values) {
+            System.out.print(v + " ");
+        }
+        System.out.println();
     }
 
 }

@@ -190,7 +190,7 @@ public class Polymorphism {
         System.out.println("\n--- 4. What is NOT dynamically dispatched ---");
         Vehicle ref = new Car("Tata Punch");
         System.out.println("Field (ref.label)  : " + ref.label); // Vehicle (reference type)
-        ref.showType();                                          // Vehicle (static hiding; prefer Vehicle.showType())
+        Vehicle.showType();                                          // Vehicle (static hiding; prefer Vehicle.showType())
         ref.start();                                             // Car (overridden instance method)
         // ref.openTrunk(); // COMPILE ERROR: Vehicle class has no openTrunk()
     }
